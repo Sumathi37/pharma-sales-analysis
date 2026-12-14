@@ -11,7 +11,7 @@ This is one of my first end-to-end EDA projects using Python.
 * Understand which cities generate more sales
 * Find top customers who contribute more revenue
 * Analyze which products are profitable
-* Identify any loss-making products
+* Identify any loss-making products 
 * Check how sales representatives are performing
 
 
